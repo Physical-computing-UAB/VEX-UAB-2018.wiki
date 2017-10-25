@@ -5,6 +5,8 @@ Aquestes tres últimes setmanes ens hem posat mans a la feina en quan les gestio
 
 Mireu com somriu!
 
+![Camp!](https://drive.google.com/file/d/0By8LxZpnDpl9R2dtbzg3S2dOT1pRQVBpaXh6WUNrUl90OVhj/view?usp=sharing)
+
 
 2.- Aquestes tres últimes setmanes (09/10-27/10), hem anat treballant la prova de concepte, i forjar l'equip amb qui intentarem arribar a la victòria més gloriosa! I si més no, segur aconseguir una gran experiència en el món de la robòtica!. Hola! Juanca, Ivan, Emmanuel, Erick, Jonathan i Marcel! :)
 
